@@ -1,16 +1,20 @@
-## Hi there 👋
+# Hi — I'm Syed Hassan Ali 👋
 
-<!--
-**syedhassanali-1002/syedhassanali-1002** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a Full-Stack JavaScript Developer with over 5 years of experience building scalable web apps and APIs.
 
-Here are some ideas to get you started:
+💻 **Tech Stack:** Node.js, Express.js, React, Next.js, Angular, TypeScript, PostgreSQL, Docker, CI/CD.  
+🚀 I’ve delivered multiple production projects for clients (under NDA).  
+📈 Currently building demo projects to showcase my work publicly.  
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 📌 Featured Projects
+- [Starter Express API](https://github.com/syedhassanali-1002/starter-express-api) — Node.js + TypeScript backend boilerplate
+- [DevOps Playbook](https://github.com/syedhassanali-1002/devops-playbook) — CI/CD + Docker examples
+- [Portfolio Website](https://github.com/syedhassanali-1002/portfolio-site) — Personal portfolio built with Next.js
+
+---
+
+📫 **Contact:** syedhassanalish@gmail.com  
+🌐 **Portfolio (coming soon)**  
+🧰 **Status:** Always open to freelance & contract projects
